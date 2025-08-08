@@ -6,7 +6,7 @@ from bot.get_cfg import get_config
 
 
 class Localisation:
-    START_TEXT = "ʜᴇʟʟᴏ ʙʀᴏᴛʜᴇʀ ɪ ᴛᴇʟᴇɢʀᴀᴍ ᴠɪᴅᴇᴏ ᴇɴᴄᴏᴅᴇʀ ʙᴏᴛ. ᴘʟᴇᴀsᴇ sᴇɴᴅ ᴍᴇ ᴀɴʏ ᴛᴇʟᴇɢʀᴀᴍ ʙɪɢ ᴠɪᴅᴇᴏ ғɪʟᴇ ɪ ᴡɪʟʟ ᴄᴏᴍᴘʀᴇss ɪᴛ ᴀs ᴀ sᴍᴀʟʟ ᴠɪᴅᴇᴏ ғɪʟᴇ! ᴘᴏᴡᴇʀᴇᴅ ʙʏ : @Sarrows_Algorithm_Bots"
+    START_TEXT = "ʜᴇʟʟᴏ ʙʀᴏᴛʜᴇʀ ɪ ᴛᴇʟᴇɢʀᴀᴍ ᴠɪᴅᴇᴏ ᴇɴᴄᴏᴅᴇʀ ʙᴏᴛ. ᴘʟᴇᴀsᴇ sᴇɴᴅ ᴍᴇ ᴀɴʏ ᴛᴇʟᴇɢʀᴀᴍ ʙɪɢ ᴠɪᴅᴇᴏ ғɪʟᴇ ɪ ᴡɪʟʟ ᴄᴏᴍᴘʀᴇss ɪᴛ ᴀs ᴀ sᴍᴀʟʟ ᴠɪᴅᴇᴏ ғɪʟᴇ! ᴘᴏᴡᴇʀᴇᴅ ʙʏ : @TheAlphaBotz"
    
     ABS_TEXT = " Please don't be selfish."
     
@@ -47,7 +47,7 @@ class Localisation:
     
     HELP_MESSAGE = get_config(
         "STRINGS_HELP_MESSAGE",
-        "<b>○ ᴄʀᴇᴀᴛᴏʀ : <a href='https://t.me/Si_Zian'>sɪ ᴢɪᴀɴ</a>\n○ sᴏᴜʀᴄᴇ ᴄᴏᴅᴇ : <a href='https://t.me/Si_Zian'>ᴘʀɪᴠᴀᴛᴇ</a>\n○os : ʜᴜxɪᴀɴ\n○ ᴄʜᴀɴɴᴇʟ : @Anime_Mayhem </b>"
+        "<b>○ ᴄʀᴇᴀᴛᴏʀ : <a href='https://t.me/Allenspark10'> Allen </a>\n○ sᴏᴜʀᴄᴇ ᴄᴏᴅᴇ : <a href='https://t.me/Si_Zian'>ᴘʀɪᴠᴀᴛᴇ</a>\n○os : ʜᴜxɪᴀɴ\n○ ᴄʜᴀɴɴᴇʟ : @Anime_Mayhem </b>"
     )
     WRONG_MESSAGE = get_config(
         "STRINGS_WRONG_MESSAGE",
