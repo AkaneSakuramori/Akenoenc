@@ -1,26 +1,26 @@
 from bot.get_cfg import get_config
 class Config(object):
     # You can keep this default
-    SESSION_NAME = get_config("SESSION_NAME", "AHCompressorBot")
+    SESSION_NAME = get_config("SESSION_NAME", "animejunctions")
     # AHCompressBot....
     # Gu Shen
-    APP_ID = int(get_config("APP_ID", "27382214"))
-    API_HASH = get_config("API_HASH", "6a3913eb3f026ab02e7ac1c420df2ad0")
-    LOG_CHANNEL = get_config("LOG_CHANNEL", "Sheikhhasinarthemodhirbow")
+    APP_ID = int(get_config("APP_ID", "23572885"))
+    API_HASH = get_config("API_HASH", "8de8fae81c4a9b2f0d7ec89b4e1ecb98")
+    LOG_CHANNEL = get_config("LOG_CHANNEL", "apnalogchannel")
     UPDATES_CHANNEL = get_config("UPDATES_CHANNEL", None) # Without `@` LOL
      # Get these values from my.telegram.org
     AUTH_USERS = set(
         int(x) for x in get_config(
-            "AUTH_USERS", "-1002809725620 7582815581 5045662848").split()
+            "AUTH_USERS", "-1002667980568 7934199474 7934199474").split()
     )
 # array , simplest method was AUTH_USERS = [] ; AUTH_USERS.append(your telegram id) 🤣
     # array to store the channel ID who are authorized to use the bot
     # dont u fucking remove this id 😤
-    TG_BOT_TOKEN = get_config("TG_BOT_TOKEN", "8219482358:AAHar5TP18PqBgJEvVIns45XBprSim3c1mE")
+    TG_BOT_TOKEN = get_config("TG_BOT_TOKEN", "8288719232:AAFrPz1DQkv2bp4qXBxTmkAHm5BA8aYaeDY")
     # the download location, where the HTTP Server runs
     DOWNLOAD_LOCATION = get_config("DOWNLOAD_LOCATION", "/app/downloads")
     # Telegram maximum file upload size
-    BOT_USERNAME = get_config("BOT_USERNAME", "TestApi908Bot")
+    BOT_USERNAME = get_config("BOT_USERNAME", "rem_480pbot")
     MAX_FILE_SIZE = 2097152000
     TG_MAX_FILE_SIZE = 2097152000
     FREE_USER_MAX_FILE_SIZE = 2097152000
