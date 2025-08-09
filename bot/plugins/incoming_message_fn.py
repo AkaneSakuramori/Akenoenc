@@ -36,7 +36,7 @@ from pyrogram.errors.exceptions.bad_request_400 import UserNotParticipant, Usern
 #from bot.helper_funcs.utils import(
 #  delete_downloads
 #)
-os.system("wget https://graph.org/file/633d1c381e4f7c9026fe4-2e1407c99533b6a636.jpg -O thumb.jpg")
+os.system("wget https://files.catbox.moe/dt7jev.jpg -O thumb.jpg")
 
 #LOGS_CHANNEL = -1001283278354
 CURRENT_PROCESSES = {}
